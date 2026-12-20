@@ -1,0 +1,4 @@
+Model,Selected Config,Train R2,Val R2,Test R2,MAE (PKR),MSE,RMSE (PKR),Train Time (s)
+Random Forest Regression,"max_depth=None, min_samples_leaf=2",0.9058,0.8519,0.8216,6265551.64,329295868813712.4,18146511.2,20.64
+Decision Tree Regression,max_depth=15,0.8943,0.797,0.8036,7272510.87,362566002392598.4,19041165.99,0.36
+Linear Regression,default,0.7134,0.7298,0.708,8634851.67,539163587939236.5,23219896.38,0.16
